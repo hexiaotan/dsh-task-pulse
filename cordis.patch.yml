@@ -1,0 +1,6 @@
+# dsh-taskpulse bundle patch.
+# Mounts the plugin row; the Client half is loaded through dsh.client and
+# renders in the conversation input dock.
+- insert:
+    - id: dsh-taskpulse
+      name: dsh-taskpulse

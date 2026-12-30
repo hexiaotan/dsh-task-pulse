@@ -1,0 +1,41 @@
+{
+  "name": "dsh-taskpulse",
+  "title": {
+    "zh": "任务脉搏 TaskPulse",
+    "en": "TaskPulse — Live Task Progress"
+  },
+  "description": {
+    "zh": "把待办清单、思考、工具调用、实时输出与耗时，汇成输入框上方的任务驾驶舱和底部进度胶囊；自动隐藏原生重复流水账，每次执行任务前自动亮起。",
+    "en": "Turn todos, reasoning, tool calls, live output and elapsed time into one cockpit above the composer and a floating bottom capsule. Native duplicate trace rows are folded away automatically, and it lights up whenever a task starts."
+  },
+  "author": "hexiaotan",
+  "homepage": "https://github.com/hexiaotan/dsh-task-pulse#readme",
+  "repository": {
+    "url": "https://github.com/hexiaotan/dsh-task-pulse.git"
+  },
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZjZiZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiM0YjYyZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTBiN2M5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJzaGluZSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTciIGZpbGw9InVybCgjZykiLz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iNjIiIGhlaWdodD0iNjIiIHJ4PSIxNiIgZmlsbD0idXJsKCNzaGluZSkiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yMiIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNyAyMWg1LjVNMTcgMzJoN00xNyA0M2g1LjUiIHN0cm9rZS1vcGFjaXR5PSIuODIiIHN0cm9rZS13aWR0aD0iMy4yIi8+CiAgICA8cGF0aCBkPSJNMzAgMjEuNWg5TTMwIDMyaDEyTTMwIDQyLjVoNyIgc3Ryb2tlLW9wYWNpdHk9Ii45NSIgc3Ryb2tlLXdpZHRoPSIzLjYiLz4KICAgIDxjaXJjbGUgY3g9IjQ5IiBjeT0iNDQiIHI9IjkuMiIgZmlsbD0iIzBlMTczMCIgZmlsbC1vcGFjaXR5PSIuMjgiIHN0cm9rZS13aWR0aD0iMi44Ii8+CiAgICA8cGF0aCBkPSJNNDQgNDQuMmwzLjQgMy4zIDYuMi02LjciIHN0cm9rZS13aWR0aD0iMi44Ii8+CiAgPC9nPgo8L3N2Zz4K",
+  "metadata": {
+    "category": "ui",
+    "labels": [
+      "todo",
+      "progress",
+      "task-status",
+      "dock",
+      "productivity"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.2.0",
+      "publishTimestamp": 1798648435,
+      "source": {
+        "type": "git",
+        "url": "https://github.com/hexiaotan/dsh-task-pulse.git",
+        "commit": "SOURCE_COMMIT_SHA"
+      },
+      "engines": {
+        "dsh": ">=0.3.0-rc.5 <0.4.0"
+      }
+    }
+  ]
+}

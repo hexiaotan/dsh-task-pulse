@@ -1,0 +1,102 @@
+{
+  "name": "dsh-taskpulse",
+  "version": "0.2.0",
+  "description": "任务脉搏 TaskPulse — 把待办清单、自动执行过程（思考、工具调用、输出与耗时）变成输入框上方的任务驾驶舱和底部进度胶囊，并自动收起原生重复流水账。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "task-progress",
+    "todo",
+    "progress-bar",
+    "tool-timeline",
+    "process-monitor"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "market",
+    "screenshots.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hexiaotan/dsh-task-pulse.git"
+  },
+  "homepage": "https://github.com/hexiaotan/dsh-task-pulse#readme",
+  "bugs": {
+    "url": "https://github.com/hexiaotan/dsh-task-pulse/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.5 <0.4.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run",
+    "build:preview": "node scripts/build-preview.mjs",
+    "listing:build": "node scripts/build-listing.mjs",
+    "pack:check": "npm run build && node scripts/pack-check.mjs",
+    "prepack": "npm run build"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "zod": "^4.6.6"
+  }
+}
