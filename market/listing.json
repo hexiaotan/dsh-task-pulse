@@ -27,11 +27,11 @@
   "versions": [
     {
       "version": "0.2.0",
-      "publishTimestamp": 1798648435,
+      "publishTimestamp": 1798649084,
       "source": {
         "type": "git",
         "url": "https://github.com/hexiaotan/dsh-task-pulse.git",
-        "commit": "SOURCE_COMMIT_SHA"
+        "commit": "7f3822068017ec050026b5562dcea52504837587"
       },
       "engines": {
         "dsh": ">=0.3.0-rc.5 <0.4.0"
